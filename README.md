@@ -159,3 +159,4 @@ Adding levels is meant to be cheap — nothing is hardcoded to "seven".
 | `questionsPerLevel` | `8`     | Correct answers needed to finish a level (3–12).    |
 | `handSnap`          | `5`     | Minute granularity when dragging hands (`5` or `1`).|
 | `voiceOn`           | `true`  | Read prompts and praise aloud.                      |
+
